@@ -1,2 +1,6 @@
-# SQL-data-warehouse-project.
-Building a modern data warehouse with MySQL, ETL processes, data modeling, and analytics.
+# Data Warehouse and Analytics Projects
+
+Welcome to the **Data Warehouse and Analytics Projects** repository!
+This project demonstrates a comprehensive data warehousing and analytical solution, from building a data warehouse to generating actionable insights. designed as a portfolio project highlights industry best practices in data engineering and analytics.
+
+---
